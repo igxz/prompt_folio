@@ -1,0 +1,20 @@
+[
+    {
+        "id": "1",
+        "title": "Code Refactoring",
+        "content": "Refactor the following {{language}} code to be more readable and efficient:\n\n```\n{{code}}\n```",
+        "tags": ["coding", "refactoring"]
+    },
+    {
+        "id": "2",
+        "title": "Email Professional",
+        "content": "Rewrite this email to be more professional and concise. The recipient is {{recipient}}.\n\nEmail draft:\n{{draft}}",
+        "tags": ["writing", "email"]
+    },
+    {
+        "id": "3",
+        "title": "Explain Concept",
+        "content": "Explain the concept of {{concept}} to a {{audience_level}} audience. Use analogies where appropriate.",
+        "tags": ["learning", "explanation"]
+    }
+]

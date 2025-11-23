@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promptfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <span class="logo-icon">✨</span>
+                <h1>Promptfolio</h1>
+            </div>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search prompts...">
+                <span class="search-shortcut">⌘K</span>
+            </div>
+            <div class="header-actions">
+                <button id="addPromptBtn" class="btn btn-primary">+ New Prompt</button>
+                <button id="themeToggleBtn" class="btn btn-icon" aria-label="Toggle Theme">🌙</button>
+            </div>
+        </header>
+
+        <main class="prompts-grid" id="promptsGrid">
+            <!-- Prompts will be injected here -->
+        </main>
+
+        <!-- Variable Input Modal -->
+        <div id="variableModal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>Fill Variables</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body" id="variableInputs">
+                    <!-- Inputs injected here -->
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary close-modal">Cancel</button>
+                    <button id="copyFilledBtn" class="btn btn-primary">Copy to Clipboard</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Add/Edit Prompt Modal -->
+        <div id="promptModal" class="modal hidden">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 id="promptModalTitle">New Prompt</h2>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group">
+                        <label for="promptTitle">Title</label>
+                        <input type="text" id="promptTitle" placeholder="e.g., Code Refactoring">
+                    </div>
+                    <div class="form-group">
+                        <label for="promptTags">Tags (comma separated)</label>
+                        <input type="text" id="promptTags" placeholder="coding, refactoring, js">
+                    </div>
+                    <div class="form-group">
+                        <label for="promptContent">Content</label>
+                        <textarea id="promptContent" placeholder="Enter your prompt here. Use {{variable}} for placeholders."></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary close-modal">Cancel</button>
+                    <button id="savePromptBtn" class="btn btn-primary">Save Prompt</button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Toast Notification -->
+        <div id="toast" class="toast hidden">Copied to clipboard!</div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
